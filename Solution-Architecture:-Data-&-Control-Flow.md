@@ -1,3 +1,4 @@
+**<h1>Solution Architecture: Data & Control Flow</h1>**
 **<h2>High-level system organization and Flow of control through the system</h2>**
 Initially the user will be directed to the home page which consist of a button which leads to the login page. If the user has an existing account the user can login through registered email and password. once the login button is pressed, if the entered fields are acceptable the user is directed to Student zone. If not user can click the register here link to register himself as a new user. Under the sign up page the user required to enter the full name, valid email address, a password which should have more than six characters. once the register button is pressed, if the entered fields are acceptable the user is directed to Student zone.<br><br>
 
